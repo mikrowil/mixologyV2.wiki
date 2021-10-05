@@ -10,6 +10,16 @@ The home page is where all the featured and categorized drinks are placed. Take 
     * Shots
     * Party Bowls
 
+# Save your favourites for later
+
+The favourites section is useful for when you want to store drinks you find. Allowing you to browse your favourite cocktails.
+
+# Test my mood
+
+The mood tester is a cocktail randomizer that changes colours as you hold your finger on the screen 
+
+
+
 
 
 
